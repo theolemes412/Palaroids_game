@@ -1,0 +1,28 @@
+{
+  "titulo": "DIGITA-DROIDS",
+  "vidas": 3,
+  "kills_por_nivel": 8,
+  "niveis": [
+    {
+      "nome": "Fácil",
+      "palavras": ["gato", "casa", "sol", "lua", "mesa", "bola", "livro", "água", "pão", "rio", "flor", "pato", "nuvem", "chuva", "vento", "fogo", "terra", "mar"],
+      "operacoes": ["+", "-"],
+      "max": 10,
+      "mult": 5
+    },
+    {
+      "nome": "Médio",
+      "palavras": ["planeta", "foguete", "escola", "janela", "estrela", "galáxia", "cometa", "robô", "energia", "metal", "ciência", "motor", "circuito", "sensor", "órbita", "satélite"],
+      "operacoes": ["+", "-", "×"],
+      "max": 20,
+      "mult": 9
+    },
+    {
+      "nome": "Difícil",
+      "palavras": ["astronomia", "laboratório", "metalurgia", "engenharia", "soldagem", "eletricidade", "gravidade", "automação", "fundição", "microscópio", "velocidade", "temperatura", "programação", "inteligência", "tecnologia", "aerodinâmica"],
+      "operacoes": ["+", "-", "×", "÷"],
+      "max": 60,
+      "mult": 12
+    }
+  ]
+}
